@@ -12,11 +12,7 @@ export default function ContactForm(){
                 <br></br>
                 Keep us posted about, just write a little message! 
             </p>
-               <div className="link">
-              <Link to="#" className="number">(+509 3226-1520)📞</Link>
-              <Link to="mailto:Seeflix11@gmail.com" className="mail">Seeflix11@gmail.com</Link>
 
-         </div>
          </div>
       
          <div className="contact-box">
