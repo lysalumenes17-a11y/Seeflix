@@ -1,0 +1,36 @@
+ *{
+   margin: 0;
+   padding: 0;
+ }
+ .nav{
+   display: flex;
+   color: white;
+   background-color: rgba(0, 0, 0, 0.6);
+   align-items: center;
+   justify-content: center;
+   height: 50px;
+   font-size: 20px;
+   position: absolute;
+   padding: 17px;
+   width: 98%;
+
+
+}
+ .nav-1{
+display: flex;
+gap: 25px;
+margin-right: 30px;
+font-size: 30px;
+ }
+
+ .nav-title{
+    font-size: 26px;
+    padding-right: 1050px;
+    
+    
+   
+  }
+.nav-2{
+   color: white;
+   text-decoration: none;
+}

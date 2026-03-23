@@ -1,0 +1,66 @@
+.about{
+  padding-top: 150px;
+  background-color: rgb(78, 9, 9);
+  height: 80vh;
+}
+.about-part{
+   text-align: center;
+   margin-bottom: 60px;
+
+}
+.titre-about{
+ font-size: 3rem;
+ font-weight:bold ;
+ color: #fdf8f8;
+ margin-bottom: 10px;
+}
+.about-part1{
+  max-width: 700px;
+  margin:  0 auto; 
+  line-height: 1.6;
+  color: rgb(248, 245, 244); 
+  font-size: 25px;
+  
+}
+
+.about-part2{
+   background: rgb(245, 208, 208);
+   position: relative;
+   margin: 30px auto;
+   margin-top: 100px;
+   max-width: 700px;
+   padding: 20px;
+   border-radius: 10px;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+   box-shadow:  0 4px 10px rgba(0,0,0,0,5);
+  font-size: 25px;
+   overflow: visible;
+}
+
+.about-part2::after {
+   content: "";
+   position: absolute;
+   top: -10%;
+  right: 2%;
+  transform: translateY(-50%);
+   width: 120px;
+   height: 100px;
+   border-radius: 90%;
+   background: url("../assets/logo.jpg") no-repeat center/contain;
+   background-size: cover;
+   background-position: center;
+  
+}
+.about-part2:hover{
+  box-shadow: 0 8px 20px rgba(0,0,0,0,7);
+  transform: translateY(-5px);
+}
+.about-part2 h2{
+    color: rgb(15, 15, 15);
+    text-align: center;
+}
+.p-2{
+   color: rgb(17, 18, 19);
+   line-height: 1.6;
+
+}

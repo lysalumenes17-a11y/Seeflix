@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+footer{
+    background-color: black;
+    color: bisque;
+    padding: 20px;
+}
+
+.footer-box{
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+}
+.footer-men nav{
+    display: flex;
+    gap:10px ;
+    margin-bottom: 20px;
+
+}
+.nav-foot{
+    text-decoration: none;
+    font-weight: bold;
+    color: antiquewhite;
+
+}
+.nav-foot :hover{
+    color: rgb(196, 137, 119);
+}
+
+.icons{
+    gap: 15px;
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.icons a{
+    font-size: 20px;
+    color: antiquewhite;
+    transition: 0.3s;
+}
+
+.icons a:hover{
+    transform: scale(1,2);
+    color: rgb(196, 137, 119);
+}
+.para{
+    opacity: 0.7;
+    font-size: 15px;
+}
